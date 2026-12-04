@@ -24,9 +24,12 @@ The table compares unique color assignments in each upstream source with the pac
 | Telegram Desktop Light | 398 | 179 | 577 |
 | Telegram Desktop Dark | 462 | 31 | 493 |
 
-- Android UI accents were checked against Telegram's current [ThemeColors.java](https://github.com/TelegramMessenger/Telegram-Android/blob/master/TMessagesProj/src/main/java/org/telegram/ui/ActionBar/ThemeColors.java). This pass retuned 45 Android color assignments: file and folder picker backgrounds now use Ubuntu aubergine instead of Telegram's default blue, yellow, and green category colors; links, location and sticker actions, player controls, and active audio progress use the Ubuntu accent; neutral icons use gray or charcoal. Semantic status, avatar, chart, and call colors remain distinct.
+- Android UI accents were checked against Telegram's current [ThemeColors.java](https://github.com/TelegramMessenger/Telegram-Android/blob/master/TMessagesProj/src/main/java/org/telegram/ui/ActionBar/ThemeColors.java). The earlier 45-key retuning keeps Ubuntu aubergine for file-picker tiles and Ubuntu accents for links, location and sticker actions, player controls, and active audio progress; semantic status, avatar, chart, and call colors remain distinct.
 - Incoming and outgoing Android reaction chips use the same gray background and charcoal text, with white text when selected.
-- Both Desktop variants use Ubuntu orange for message links. Desktop Light uses a dark foreground for selected shared-media tabs, keeping the label readable on the apricot highlight.
+- Android and Desktop Light use matching near-white outgoing message bubbles, white media play icons, charcoal audio titles, Ubuntu-orange active audio, and a soft apricot inactive waveform. Android's unread voice dot also uses Ubuntu orange.
+- Desktop Light shared-media tabs use a pale apricot selected background, an apricot label, and gray inactive labels to match Android. Telegram Desktop exposes these through shared theme keys, so the text-color change also affects secondary labels and light-button text elsewhere in the client.
+- Desktop Light's near-white outgoing bubble color applies to outgoing text and media messages alike; Telegram Desktop does not expose a separate theme key for only audio/file bubble backgrounds.
+- Both Desktop variants use Ubuntu orange for message links.
 - The Android upstream publishes one light `.attheme` file. Its direct GitHub fork has the same original theme file; no separate Ubuntu Dark Android variant was found.
 - The Android wallpaper bytes remain embedded in the theme. Desktop Light and Dark packages retain separate upstream attribution.
 
