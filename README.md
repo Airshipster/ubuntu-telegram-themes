@@ -25,6 +25,7 @@ The table compares unique color assignments in each upstream source with the pac
 | Telegram Desktop Dark | 462 | 31 | 493 |
 
 - Android UI accents were checked against Telegram's current [ThemeColors.java](https://github.com/TelegramMessenger/Telegram-Android/blob/master/TMessagesProj/src/main/java/org/telegram/ui/ActionBar/ThemeColors.java). The earlier 45-key retuning keeps Ubuntu aubergine for file-picker tiles and Ubuntu accents for links, location and sticker actions, player controls, and active audio progress; semantic status, avatar, chart, and call colors remain distinct.
+- Android's newer glass navigation tabs now use a pale apricot selected surface and saturated Ubuntu-orange text instead of the default blue. The overly dark search-section surface and dialog top surface were changed to light neutrals; dialog action labels use the stronger Ubuntu orange.
 - Incoming and outgoing Android reaction chips use the same gray background and charcoal text, with white text when selected.
 - Android and Desktop Light use matching near-white outgoing message bubbles, white media play icons, charcoal audio titles, Ubuntu-orange active audio, and a soft apricot inactive waveform. Android's unread voice dot also uses Ubuntu orange.
 - Desktop Light shared-media tabs use a pale apricot selected background, an apricot label, and gray inactive labels to match Android. Telegram Desktop exposes these through shared theme keys, so the text-color change also affects secondary labels and light-button text elsewhere in the client.
