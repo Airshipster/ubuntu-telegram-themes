@@ -14,6 +14,26 @@ GitHub marks the Android theme repository as this repository's parent. The conte
 
 The root `background.png` is the original Android theme preview, not its wallpaper. The Android wallpaper is embedded in the `.attheme` file.
 
+## Theme previews
+
+The screenshots are separate preview assets, not embedded in the theme packages. The Desktop theme archives contain their wallpaper and color settings; Telegram renders its apply dialog from the theme itself.
+
+- **Android Light** — [`previews/android-light.png`](previews/android-light.png), copied from the Android upstream's `background.png` preview.
+- **Telegram Desktop Light** — [`previews/desktop-light.png`](previews/desktop-light.png), from the [upstream preview](https://github.com/michaelkisiel/ubuntu-light-telegram-theme/blob/master/UbuntuLightScreenshot.png).
+- **Telegram Desktop Dark** — [`previews/desktop-dark.png`](previews/desktop-dark.png), from the [upstream preview](https://github.com/michaelkisiel/ubuntu-dark-telegram-theme/blob/master/UbuntuDarkScreenshot.png).
+
+### Android Light
+
+![Android Light theme preview](previews/android-light.png)
+
+### Telegram Desktop Light
+
+![Telegram Desktop Light theme preview](previews/desktop-light.png)
+
+### Telegram Desktop Dark
+
+![Telegram Desktop Dark theme preview](previews/desktop-dark.png)
+
 ## Coverage and changes
 
 The table compares unique color assignments in each upstream source with the packaged theme. Counts are keys, not the number of values whose colors were changed.
